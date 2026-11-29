@@ -112,3 +112,7 @@
 ## 2026-11-28
 - Commits this week: 73 | Active repos: 5 | Streak: 2d
 - Last push: [la-weather-automet](https://github.com/nattapongsindhu/la-weather-automet)
+
+## 2026-11-29
+- Commits this week: 86 | Active repos: 5 | Streak: 3d
+- Last push: [it-for-me](https://github.com/nattapongsindhu/it-for-me)
