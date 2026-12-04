@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 06:09 UTC",
+  "updated": "2026-12-04 14:17 UTC",
   "public_repos": 25,
   "total_stars": 2,
   "total_forks": 0,
@@ -21,42 +21,72 @@
       2
     ]
   ],
-  "weekly_commits": 105,
+  "weekly_commits": 93,
   "active_repos": [
     {
-      "name": "5-pinto",
-      "commits": 18,
-      "pushed": "2026-12-03"
-    },
-    {
-      "name": "thailand-football",
-      "commits": 26,
-      "pushed": "2026-12-03"
+      "name": "la-weather-automet",
+      "commits": 11,
+      "pushed": "2026-12-04"
     },
     {
       "name": "it-for-me",
-      "commits": 13,
-      "pushed": "2026-12-02"
+      "commits": 12,
+      "pushed": "2026-12-04"
     },
     {
       "name": "grants-for-me",
-      "commits": 13,
-      "pushed": "2026-12-02"
+      "commits": 12,
+      "pushed": "2026-12-04"
     },
     {
-      "name": "student-star",
-      "commits": 5,
-      "pushed": "2026-12-02"
-    }
-  ],
-  "latest_repo": "5-pinto",
-  "latest_pushed": "2026-12-03",
-  "streak_days": 0,
-  "repo_index": [
+      "name": "Unrealized-Loss",
+      "commits": 6,
+      "pushed": "2026-12-03"
+    },
     {
       "name": "5-pinto",
-      "description": "Weekly Meal Prep & Bento Menu Planner \u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e40\u0e21\u0e19\u0e39\u0e02\u0e49\u0e32\u0e27\u0e01\u0e25\u0e48\u0e2d\u0e07 5 \u0e27\u0e31\u0e19\u0e17\u0e33\u0e07\u0e32\u0e19 (\u0e28\u0e38\u0e01\u0e23\u0e4c\u2013\u0e2d\u0e31\u0e07\u0e04\u0e32\u0e23) \u0e1e\u0e23\u0e49\u0e2d\u0e21 checklist \u0e41\u0e25\u0e30\u0e41\u0e1c\u0e19\u0e40\u0e15\u0e23\u0e35\u0e22\u0e21\u0e2d\u0e32\u0e2b\u0e32\u0e23",
+      "commits": 26,
+      "pushed": "2026-12-03"
+    }
+  ],
+  "latest_repo": "la-weather-automet",
+  "latest_pushed": "2026-12-04",
+  "streak_days": 2,
+  "repo_index": [
+    {
+      "name": "la-weather-automet",
+      "description": "Zero-cost weather data pipeline \u2014 GitHub Actions fetches LA weather every 6h, auto-commits analysis and SVG chart to GitHub Pages",
+      "language": "Python",
+      "pushed": "2026-12-04"
+    },
+    {
+      "name": "it-for-me",
+      "description": "\ud83c\udfe5 Automated Healthcare IT & Biomedical job tracker built with Next.js, Supabase, and Python. Features a real-time dashboard for tracking clinical technology and tech support opportunities.",
+      "language": "TypeScript",
+      "pushed": "2026-12-04"
+    },
+    {
+      "name": "grants-for-me",
+      "description": "A minimal, automated grant discovery web app focused on free workforce training opportunities in California. Built with Next.js and Python.",
+      "language": "TypeScript",
+      "pushed": "2026-12-04"
+    },
+    {
+      "name": "Unrealized-Loss",
+      "description": "Stamp. Bitcoin. Her Heart. \u2014 A data project tracking three assets over the same relationship timeline.",
+      "language": "Python",
+      "pushed": "2026-12-03"
+    },
+    {
+      "name": "5-pinto",
+      "description": "America Runs on Pinto. \u2014 Minimal GitHub-styled 5-day meal prep & grocery planner.",
       "language": "HTML",
+      "pushed": "2026-12-03"
+    },
+    {
+      "name": "GitHub-Evolution",
+      "description": "Tracking and documenting my GitHub development progress, goals, and milestones.",
+      "language": "Python",
       "pushed": "2026-12-03"
     },
     {
@@ -66,39 +96,9 @@
       "pushed": "2026-12-03"
     },
     {
-      "name": "it-for-me",
-      "description": "\ud83c\udfe5 Automated Healthcare IT & Biomedical job tracker built with Next.js, Supabase, and Python. Features a real-time dashboard for tracking clinical technology and tech support opportunities.",
-      "language": "TypeScript",
-      "pushed": "2026-12-02"
-    },
-    {
-      "name": "grants-for-me",
-      "description": "A minimal, automated grant discovery web app focused on free workforce training opportunities in California. Built with Next.js and Python.",
-      "language": "TypeScript",
-      "pushed": "2026-12-02"
-    },
-    {
       "name": "student-star",
       "description": "Personal Academic Command Center & LACCD Cross-Enrollment Planner | Zero Missed Assignments -> Protect an A in Every Class (18 Units - LACC Cybersecurity)",
       "language": "TypeScript",
-      "pushed": "2026-12-02"
-    },
-    {
-      "name": "la-weather-automet",
-      "description": "Zero-cost weather data pipeline \u2014 GitHub Actions fetches LA weather every 6h, auto-commits analysis and SVG chart to GitHub Pages",
-      "language": "Python",
-      "pushed": "2026-12-02"
-    },
-    {
-      "name": "Unrealized-Loss",
-      "description": "Stamp. Bitcoin. Her Heart. \u2014 A data project tracking three assets over the same relationship timeline.",
-      "language": "Python",
-      "pushed": "2026-12-02"
-    },
-    {
-      "name": "GitHub-Evolution",
-      "description": "Tracking and documenting my GitHub development progress, goals, and milestones.",
-      "language": "Python",
       "pushed": "2026-12-02"
     },
     {
