@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09 19:55 UTC",
-  "public_repos": 25,
+  "updated": "2026-12-10 21:55 UTC",
+  "public_repos": 27,
   "total_stars": 2,
   "total_forks": 0,
   "top_languages": [
@@ -9,79 +9,91 @@
       10
     ],
     [
-      "Python",
-      6
+      "HTML",
+      7
     ],
     [
-      "HTML",
-      5
+      "Python",
+      6
     ],
     [
       "Rust",
       2
     ]
   ],
-  "weekly_commits": 83,
+  "weekly_commits": 138,
   "active_repos": [
     {
-      "name": "la-weather-automet",
-      "commits": 15,
-      "pushed": "2026-12-09"
+      "name": "us-education",
+      "commits": 46,
+      "pushed": "2026-12-10"
     },
     {
       "name": "it-for-me",
       "commits": 13,
-      "pushed": "2026-12-09"
+      "pushed": "2026-12-10"
     },
     {
       "name": "grants-for-me",
       "commits": 13,
-      "pushed": "2026-12-09"
+      "pushed": "2026-12-10"
     },
-    {
-      "name": "Unrealized-Loss",
-      "commits": 6,
-      "pushed": "2026-12-08"
-    },
-    {
-      "name": "GitHub-Evolution",
-      "commits": 6,
-      "pushed": "2026-12-08"
-    }
-  ],
-  "latest_repo": "la-weather-automet",
-  "latest_pushed": "2026-12-09",
-  "streak_days": 0,
-  "repo_index": [
     {
       "name": "la-weather-automet",
-      "description": "Zero-cost weather data pipeline \u2014 GitHub Actions fetches LA weather every 6h, auto-commits analysis and SVG chart to GitHub Pages",
-      "language": "Python",
-      "pushed": "2026-12-09"
+      "commits": 15,
+      "pushed": "2026-12-10"
+    },
+    {
+      "name": "box-rank",
+      "commits": 39,
+      "pushed": "2026-12-10"
+    }
+  ],
+  "latest_repo": "us-education",
+  "latest_pushed": "2026-12-10",
+  "streak_days": 2,
+  "repo_index": [
+    {
+      "name": "us-education",
+      "description": "Static, black-and-white course plans for six community college to CSULA pathways: LACC Engineering, LACC Cybersecurity, GCC Pilot Training, CSULA Aviation, CSULA CIS and CSULA Electrical Engineering. Unofficial planning aid, not a transfer or degree audit.",
+      "language": "HTML",
+      "pushed": "2026-12-10"
     },
     {
       "name": "it-for-me",
       "description": "\ud83c\udfe5 Automated Healthcare IT & Biomedical job tracker built with Next.js, Supabase, and Python. Features a real-time dashboard for tracking clinical technology and tech support opportunities.",
       "language": "TypeScript",
-      "pushed": "2026-12-09"
+      "pushed": "2026-12-10"
     },
     {
       "name": "grants-for-me",
       "description": "A minimal, automated grant discovery web app focused on free workforce training opportunities in California. Built with Next.js and Python.",
       "language": "TypeScript",
-      "pushed": "2026-12-09"
+      "pushed": "2026-12-10"
+    },
+    {
+      "name": "la-weather-automet",
+      "description": "Zero-cost weather data pipeline \u2014 GitHub Actions fetches LA weather every 6h, auto-commits analysis and SVG chart to GitHub Pages",
+      "language": "Python",
+      "pushed": "2026-12-10"
+    },
+    {
+      "name": "box-rank",
+      "description": "Minimal black-and-white table of the current male world boxing champions: 18 divisions, WBA / WBC / WBO / IBF / The Ring. Static HTML, no build step.",
+      "language": "HTML",
+      "pushed": "2026-12-10"
     },
     {
       "name": "Unrealized-Loss",
       "description": "Stamp. Bitcoin. Her Heart. \u2014 A data project tracking three assets over the same relationship timeline.",
       "language": "Python",
-      "pushed": "2026-12-08"
+      "pushed": "2026-12-09"
     },
     {
       "name": "GitHub-Evolution",
       "description": "Tracking and documenting my GitHub development progress, goals, and milestones.",
       "language": "Python",
-      "pushed": "2026-12-08"
+      "pushed": "2026-12-09"
     },
     {
       "name": "5-pinto",

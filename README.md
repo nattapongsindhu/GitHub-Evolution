@@ -1,9 +1,9 @@
 # 🧬 GitHub Evolution
 
-![Last Update](https://img.shields.io/badge/Updated-2026-12-09_19%3A55_UTC-blue?style=flat-square)
-![Repos](https://img.shields.io/badge/Public_Repos-25-informational?style=flat-square)
+![Last Update](https://img.shields.io/badge/Updated-2026-12-10_21%3A55_UTC-blue?style=flat-square)
+![Repos](https://img.shields.io/badge/Public_Repos-27-informational?style=flat-square)
 ![Stars](https://img.shields.io/badge/Total_Stars-2-yellow?style=flat-square)
-![Weekly](https://img.shields.io/badge/Commits_This_Week-83-brightgreen?style=flat-square)
+![Weekly](https://img.shields.io/badge/Commits_This_Week-138-brightgreen?style=flat-square)
 
 > Tracking my GitHub development progress, goals, and milestones.
 > Auto-updated daily via GitHub Actions.
@@ -14,13 +14,13 @@
 
 | Metric | Value |
 |--------|-------|
-| 📁 Public Repositories | 25 |
+| 📁 Public Repositories | 27 |
 | ⭐ Total Stars | 2 |
 | 🍴 Total Forks | 0 |
-| 📝 Commits This Week | 83 |
-| 📅 Current Streak | 0 days |
-| 🚀 Last Active Repo | [la-weather-automet](https://github.com/nattapongsindhu/la-weather-automet) |
-| 🕐 Last Push | 2026-12-09 |
+| 📝 Commits This Week | 138 |
+| 📅 Current Streak | 2 days |
+| 🚀 Last Active Repo | [us-education](https://github.com/nattapongsindhu/us-education) |
+| 🕐 Last Push | 2026-12-10 |
 
 ---
 
@@ -28,19 +28,19 @@
 
 | Repository | Commits (7d) | Last Push |
 |------------|-------------|----------|
-| [la-weather-automet](https://github.com/nattapongsindhu/la-weather-automet) | 15 | 2026-12-09 |
-| [it-for-me](https://github.com/nattapongsindhu/it-for-me) | 13 | 2026-12-09 |
-| [grants-for-me](https://github.com/nattapongsindhu/grants-for-me) | 13 | 2026-12-09 |
-| [Unrealized-Loss](https://github.com/nattapongsindhu/Unrealized-Loss) | 6 | 2026-12-08 |
-| [GitHub-Evolution](https://github.com/nattapongsindhu/GitHub-Evolution) | 6 | 2026-12-08 |
+| [us-education](https://github.com/nattapongsindhu/us-education) | 46 | 2026-12-10 |
+| [it-for-me](https://github.com/nattapongsindhu/it-for-me) | 13 | 2026-12-10 |
+| [grants-for-me](https://github.com/nattapongsindhu/grants-for-me) | 13 | 2026-12-10 |
+| [la-weather-automet](https://github.com/nattapongsindhu/la-weather-automet) | 15 | 2026-12-10 |
+| [box-rank](https://github.com/nattapongsindhu/box-rank) | 39 | 2026-12-10 |
 
 ---
 
 ## 💻 Top Languages
 
 - TypeScript: 10 repos
+- HTML: 7 repos
 - Python: 6 repos
-- HTML: 5 repos
 - Rust: 2 repos
 
 ---
@@ -49,11 +49,13 @@
 
 | Repo | Description | Language | Last Push |
 |------|-------------|----------|-----------|
-| [la-weather-automet](https://github.com/nattapongsindhu/la-weather-automet) | Zero-cost weather data pipeline — GitHub Actions fetches LA weather every 6h, auto-commits analysis and SVG chart to GitHub Pages | Python | 2026-12-09 |
-| [it-for-me](https://github.com/nattapongsindhu/it-for-me) | 🏥 Automated Healthcare IT & Biomedical job tracker built with Next.js, Supabase, and Python. Features a real-time dashboard for tracking clinical technology and tech support opportunities. | TypeScript | 2026-12-09 |
-| [grants-for-me](https://github.com/nattapongsindhu/grants-for-me) | A minimal, automated grant discovery web app focused on free workforce training opportunities in California. Built with Next.js and Python. | TypeScript | 2026-12-09 |
-| [Unrealized-Loss](https://github.com/nattapongsindhu/Unrealized-Loss) | Stamp. Bitcoin. Her Heart. — A data project tracking three assets over the same relationship timeline. | Python | 2026-12-08 |
-| [GitHub-Evolution](https://github.com/nattapongsindhu/GitHub-Evolution) | Tracking and documenting my GitHub development progress, goals, and milestones. | Python | 2026-12-08 |
+| [us-education](https://github.com/nattapongsindhu/us-education) | Static, black-and-white course plans for six community college to CSULA pathways: LACC Engineering, LACC Cybersecurity, GCC Pilot Training, CSULA Aviation, CSULA CIS and CSULA Electrical Engineering. Unofficial planning aid, not a transfer or degree audit. | HTML | 2026-12-10 |
+| [it-for-me](https://github.com/nattapongsindhu/it-for-me) | 🏥 Automated Healthcare IT & Biomedical job tracker built with Next.js, Supabase, and Python. Features a real-time dashboard for tracking clinical technology and tech support opportunities. | TypeScript | 2026-12-10 |
+| [grants-for-me](https://github.com/nattapongsindhu/grants-for-me) | A minimal, automated grant discovery web app focused on free workforce training opportunities in California. Built with Next.js and Python. | TypeScript | 2026-12-10 |
+| [la-weather-automet](https://github.com/nattapongsindhu/la-weather-automet) | Zero-cost weather data pipeline — GitHub Actions fetches LA weather every 6h, auto-commits analysis and SVG chart to GitHub Pages | Python | 2026-12-10 |
+| [box-rank](https://github.com/nattapongsindhu/box-rank) | Minimal black-and-white table of the current male world boxing champions: 18 divisions, WBA / WBC / WBO / IBF / The Ring. Static HTML, no build step. | HTML | 2026-12-10 |
+| [Unrealized-Loss](https://github.com/nattapongsindhu/Unrealized-Loss) | Stamp. Bitcoin. Her Heart. — A data project tracking three assets over the same relationship timeline. | Python | 2026-12-09 |
+| [GitHub-Evolution](https://github.com/nattapongsindhu/GitHub-Evolution) | Tracking and documenting my GitHub development progress, goals, and milestones. | Python | 2026-12-09 |
 | [5-pinto](https://github.com/nattapongsindhu/5-pinto) | America Runs on Pinto. — Minimal GitHub-styled 5-day meal prep & grocery planner. | HTML | 2026-12-03 |
 | [thailand-football](https://github.com/nattapongsindhu/thailand-football) | Public directory of Thai football competitions, teams, seasons, and verified roster sources. | Rust | 2026-12-03 |
 | [student-star](https://github.com/nattapongsindhu/student-star) | Personal Academic Command Center & LACCD Cross-Enrollment Planner | Zero Missed Assignments -> Protect an A in Every Class (18 Units - LACC Cybersecurity) | TypeScript | 2026-12-02 |
@@ -88,4 +90,4 @@
 
 ---
 
-_Stats auto-generated from GitHub API · Last run: 2026-12-09 19:55 UTC_
+_Stats auto-generated from GitHub API · Last run: 2026-12-10 21:55 UTC_
