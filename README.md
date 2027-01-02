@@ -1,9 +1,9 @@
 # 🧬 GitHub Evolution
 
-![Last Update](https://img.shields.io/badge/Updated-2027-01-01_14%3A28_UTC-blue?style=flat-square)
-![Repos](https://img.shields.io/badge/Public_Repos-28-informational?style=flat-square)
+![Last Update](https://img.shields.io/badge/Updated-2027-01-02_12%3A58_UTC-blue?style=flat-square)
+![Repos](https://img.shields.io/badge/Public_Repos-27-informational?style=flat-square)
 ![Stars](https://img.shields.io/badge/Total_Stars-3-yellow?style=flat-square)
-![Weekly](https://img.shields.io/badge/Commits_This_Week-166-brightgreen?style=flat-square)
+![Weekly](https://img.shields.io/badge/Commits_This_Week-66-brightgreen?style=flat-square)
 
 > Tracking my GitHub development progress, goals, and milestones.
 > Auto-updated daily via GitHub Actions.
@@ -14,13 +14,13 @@
 
 | Metric | Value |
 |--------|-------|
-| 📁 Public Repositories | 28 |
+| 📁 Public Repositories | 27 |
 | ⭐ Total Stars | 3 |
 | 🍴 Total Forks | 0 |
-| 📝 Commits This Week | 166 |
+| 📝 Commits This Week | 66 |
 | 📅 Current Streak | 0 days |
 | 🚀 Last Active Repo | [la-weather-automet](https://github.com/nattapongsindhu/la-weather-automet) |
-| 🕐 Last Push | 2027-01-01 |
+| 🕐 Last Push | 2027-01-02 |
 
 ---
 
@@ -28,18 +28,18 @@
 
 | Repository | Commits (7d) | Last Push |
 |------------|-------------|----------|
-| [la-weather-automet](https://github.com/nattapongsindhu/la-weather-automet) | 20 | 2027-01-01 |
-| [it-for-me](https://github.com/nattapongsindhu/it-for-me) | 14 | 2027-01-01 |
-| [grants-for-me](https://github.com/nattapongsindhu/grants-for-me) | 14 | 2027-01-01 |
-| [Unrealized-Loss](https://github.com/nattapongsindhu/Unrealized-Loss) | 7 | 2026-12-31 |
-| [GitHub-Evolution](https://github.com/nattapongsindhu/GitHub-Evolution) | 6 | 2026-12-31 |
+| [la-weather-automet](https://github.com/nattapongsindhu/la-weather-automet) | 20 | 2027-01-02 |
+| [it-for-me](https://github.com/nattapongsindhu/it-for-me) | 14 | 2027-01-02 |
+| [grants-for-me](https://github.com/nattapongsindhu/grants-for-me) | 14 | 2027-01-02 |
+| [Unrealized-Loss](https://github.com/nattapongsindhu/Unrealized-Loss) | 7 | 2027-01-01 |
+| [GitHub-Evolution](https://github.com/nattapongsindhu/GitHub-Evolution) | 6 | 2027-01-01 |
 
 ---
 
 ## 💻 Top Languages
 
 - TypeScript: 10 repos
-- HTML: 8 repos
+- HTML: 7 repos
 - Python: 6 repos
 - Rust: 2 repos
 
@@ -49,12 +49,11 @@
 
 | Repo | Description | Language | Last Push |
 |------|-------------|----------|-----------|
-| [la-weather-automet](https://github.com/nattapongsindhu/la-weather-automet) | Zero-cost weather data pipeline — GitHub Actions fetches LA weather every 6h, auto-commits analysis and SVG chart to GitHub Pages | Python | 2027-01-01 |
-| [it-for-me](https://github.com/nattapongsindhu/it-for-me) | 🏥 Automated Healthcare IT & Biomedical job tracker built with Next.js, Supabase, and Python. Features a real-time dashboard for tracking clinical technology and tech support opportunities. | TypeScript | 2027-01-01 |
-| [grants-for-me](https://github.com/nattapongsindhu/grants-for-me) | A minimal, automated grant discovery web app focused on free workforce training opportunities in California. Built with Next.js and Python. | TypeScript | 2027-01-01 |
-| [Unrealized-Loss](https://github.com/nattapongsindhu/Unrealized-Loss) | Stamp. Bitcoin. Her Heart. — A data project tracking three assets over the same relationship timeline. | Python | 2026-12-31 |
-| [GitHub-Evolution](https://github.com/nattapongsindhu/GitHub-Evolution) | Tracking and documenting my GitHub development progress, goals, and milestones. | Python | 2026-12-31 |
-| [won-the-lotto](https://github.com/nattapongsindhu/won-the-lotto) | Lottery winner planning guide with claim, tax, wallet, and financial safety checklists. | HTML | 2026-12-29 |
+| [la-weather-automet](https://github.com/nattapongsindhu/la-weather-automet) | Zero-cost weather data pipeline — GitHub Actions fetches LA weather every 6h, auto-commits analysis and SVG chart to GitHub Pages | Python | 2027-01-02 |
+| [it-for-me](https://github.com/nattapongsindhu/it-for-me) | 🏥 Automated Healthcare IT & Biomedical job tracker built with Next.js, Supabase, and Python. Features a real-time dashboard for tracking clinical technology and tech support opportunities. | TypeScript | 2027-01-02 |
+| [grants-for-me](https://github.com/nattapongsindhu/grants-for-me) | A minimal, automated grant discovery web app focused on free workforce training opportunities in California. Built with Next.js and Python. | TypeScript | 2027-01-02 |
+| [Unrealized-Loss](https://github.com/nattapongsindhu/Unrealized-Loss) | Stamp. Bitcoin. Her Heart. — A data project tracking three assets over the same relationship timeline. | Python | 2027-01-01 |
+| [GitHub-Evolution](https://github.com/nattapongsindhu/GitHub-Evolution) | Tracking and documenting my GitHub development progress, goals, and milestones. | Python | 2027-01-01 |
 | [student-star](https://github.com/nattapongsindhu/student-star) | Personal Academic Command Center & LACCD Cross-Enrollment Planner | Zero Missed Assignments -> Protect an A in Every Class (18 Units - LACC Cybersecurity) | TypeScript | 2026-12-27 |
 | [us-education](https://github.com/nattapongsindhu/us-education) | Static, black-and-white course plans for six community college to CSULA pathways: LACC Engineering, LACC Cybersecurity, GCC Pilot Training, CSULA Aviation, CSULA CIS and CSULA Electrical Engineering. Unofficial planning aid, not a transfer or degree audit. | HTML | 2026-12-23 |
 | [thailand-football](https://github.com/nattapongsindhu/thailand-football) | Public directory of Thai football competitions, teams, seasons, and verified roster sources. | Rust | 2026-12-12 |
@@ -91,4 +90,4 @@
 
 ---
 
-_Stats auto-generated from GitHub API · Last run: 2027-01-01 14:28 UTC_
+_Stats auto-generated from GitHub API · Last run: 2027-01-02 12:58 UTC_
